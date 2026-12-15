@@ -1,0 +1,12 @@
+[alias]
+xtask = "run --quiet --package xtask --"
+
+# All locked registry packages are stored with this project.
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor/registry"
+
+[net]
+offline = true

@@ -1,0 +1,16 @@
+iCraft app icon (icraft-source.png and every file derived from it in this
+directory: craft-anything.svg, craft-anything-1024.png, craft-anything.icns,
+craft-anything.ico and hicolor/).
+
+The artwork—a white hammer striking a stylized "i" on a black tile—was supplied by the
+project owner for use as the iCraft logo and app icon. It is not covered by Craft Anything's
+MIT OR Apache-2.0 license, which covers the code; all rights in the artwork as supplied
+remain with its owner.
+
+This icon replaces the previous raven artwork. That raven and the ArtCraft marks were
+ArtCraft-team property, used only as part of Craft Anything itself under
+docs/brand/LICENSE-brand.txt, which requires forks and modified versions to remove them
+and replace them with their own icon. iCraft is such a modified version (based on Craft
+Anything by the ArtCraft team) and does not use the ArtCraft marks.
+
+trace.py is a tool, covered by the repository's MIT OR Apache-2.0 license.

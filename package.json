@@ -1,0 +1,27 @@
+{
+  "name": "icraft",
+  "private": true,
+  "version": "0.6.1",
+  "description": "Convenience npm scripts for building/running iCraft (native Rust desktop app + Trunk web viewer).",
+  "scripts": {
+    "build": "cargo build -p craft-anything --frozen",
+    "build:release": "cargo build -p craft-anything --release --frozen",
+    "build:cli": "cargo build -p craft-anything-cli --frozen",
+    "build:web": "cd apps/craft-anything-web && trunk build --release",
+    "dev:web": "cd apps/craft-anything-web && trunk serve",
+    "start": "cargo run -p craft-anything --frozen",
+    "check": "cargo check --workspace --frozen",
+    "test:ui": "cargo test -p craft-anything-ui-egui --frozen",
+    "build:linux": "bash ./build-linux.sh",
+    "build:linux:release": "bash ./build-linux.sh --release",
+    "build:windows": "powershell -ExecutionPolicy Bypass -File ./build-windows.ps1",
+    "build:windows:release": "powershell -ExecutionPolicy Bypass -File ./build-windows.ps1 -Release"
+  },
+  "packageManager": "npm",
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "note": "This is not an Electron/Node app; scripts wrap the real Cargo/Trunk builds."
+}
